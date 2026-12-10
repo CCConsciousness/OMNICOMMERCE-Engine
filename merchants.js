@@ -1,0 +1,2 @@
+'use strict';
+const merchants=[{id:'cafe',name:'Sample Café',description:'Food and beverages',items:[['Breakfast platter',1899],['Sandwich',1299],['Coffee',399]]},{id:'books',name:'Sample Bookshop',description:'Books and gifts',items:[['Hardcover collection',3999],['Paperback',1499],['Journal',899]]},{id:'services',name:'Sample Studio',description:'Professional services',items:[['Consultation',7500],['Introductory session',3500]]}];
